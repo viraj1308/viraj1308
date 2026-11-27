@@ -12,6 +12,7 @@
 I turn operational data into decisions people can act on. That means gathering requirements, writing SQL, building models in Python and delivering dashboards in Power BI. My experience covers hospitality operations, education services and IT consulting across the UK and India.
 
 **🛂 Right to work:** UK Graduate Visa until early 2028; will need sponsorship after that
+
 **⚡ Currently:** building *Hospitality Failure Radar* · studying for Microsoft PL-300
 
 ---
@@ -62,10 +63,10 @@ I turn operational data into decisions people can act on. That means gathering r
 <summary><b>Full skills list</b></summary>
 <br>
 
-**Analysis:** SQL (PostgreSQL, MySQL, SQLite) · Python (pandas, scikit-learn, spaCy, NLTK) · Excel
-**BI:** Power BI (DAX, Power Query) · Streamlit
-**Business analysis:** requirements gathering · process mapping · user stories · UAT · Agile/Scrum · Jira · Confluence
-**Methods:** regression · event studies · clustering · NLP · forecasting · anomaly detection
+**Analysis:** SQL (PostgreSQL, MySQL, SQLite) · Python (pandas, scikit-learn, spaCy, NLTK) · Excel<br>
+**BI:** Power BI (DAX, Power Query) · Streamlit<br>
+**Business analysis:** requirements gathering · process mapping · user stories · UAT · Agile/Scrum · Jira · Confluence<br>
+**Methods:** regression · event studies · clustering · NLP · forecasting · anomaly detection<br>
 **Finance data:** Bloomberg Terminal
 
 </details>
