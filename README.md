@@ -30,6 +30,7 @@ I turn operational data into decisions people can act on. That means gathering r
 
 | Project | What it shows |
 |---|---|
+| [**Event Planner App**](https://github.com/viraj1308/EventPlannerProject) | A relational Access database (clients, events, vendors) with SQL queries, an Excel front end and VBA automation that writes new events to the database. Built for a small-business planner. |
 | **BA case study: student agency ERP** *(repo coming soon)* | Requirements, as-is/to-be process maps, user stories and a UAT plan from the Prime Study Abroad ERP rollout (confidential details removed) |
 
 ## 🛠️ Tools I've built
